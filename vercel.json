@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","outputDirectory":"dist","rewrites":[{"source":"/api/(.*)","destination":"https://YOUR-BACKEND-URL/api/$1"},{"source":"/health","destination":"https://YOUR-BACKEND-URL/health"},{"source":"/scenario/(.*)","destination":"https://YOUR-BACKEND-URL/scenario/$1"}]}
